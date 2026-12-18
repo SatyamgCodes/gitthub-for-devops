@@ -1,0 +1,51 @@
+ 4 git init                                                                                                        
+   5 git status                                                                                                      
+   6 git add .                                                                                                       
+   7 git commit "first commit"                                                                                       
+   8 git commit -m "First commit"                                                                                    
+   9 ls                                                                                                              
+  10 lm                                                                                                              
+  11 git remote add origin https://github.com/SatyamgCodes/gitthub-for-devops.git                                    
+  12 git remore -v                                                                                                   
+  13 git remote -v                                                                                                   
+  14 git remote set-url origin https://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@github.com/SatyamgCodes/gitthub-fo...
+  15 git remote -v                                                                                                   
+  16 git push origin master                                                                                          
+  17 git remote -v                                                                                                   
+  18 git history                                                                                                     
+  19 git logs                                                                                                        
+  20 git log                                                                                                         
+  21 history                                                                                                         
+  22 git status                                                                                                      
+  23 git add .                                                                                                       
+  24 git commit -m "add git_commands"                                                                                
+  25 git push origin master                                                                                          
+  26 git push                                                                                                        
+  27 git push origin master                                                                                          
+  28 git remote set-url origin https://github.com/SatyamgCodes/gitthub-for-devops.git                                
+  29 git remote -v                                                                                                   
+  30 git status                                                                                                      
+  31 git push origin master                                                                                          
+  32 git remote -v                                                                                                   
+  33 git remote set-url origin https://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@github.com/SatyamgCodes/gitthub-fo...
+  34 git remote -v                                                                                                   
+  35 git push origin master                                                                                          
+  36 git remote -v                                                                                                   
+  37 git status                                                                                                      
+  38 git add .                                                                                                       
+  39 git push origin master                                                                                          
+  40 git status                                                                                                      
+  41 git add .                                                                                                       
+  42 git commit -m "Second Commit"                                                                                   
+  43 git push origin master                                                                                          
+  44 git status                                                                                                      
+  45 git push origin master                                                                                          
+  46 git push origin master                                                                                          
+  47 git pull origin master                                                                                          
+  48 git log --oneline                                                                                               
+  49 git branch dev                                                                                                  
+  50 git branch                                                                                                      
+  51 get checkout dev                                                                                                
+  52 git checkout dev                                                                                                
+  53 git branch                                                                                                      
+  54 git log --oneline                                                                                               
