@@ -1,1 +1,4 @@
-print("Hello friends");
+
+"""Testing module."""
+
+print("Hello friends")

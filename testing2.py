@@ -1,3 +1,4 @@
-print("This is second file");
 
+"""Second testing module."""
 
+print("This is second file")
